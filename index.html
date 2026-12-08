@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aurora Cyberpunk portfolio of J Srisailam, final-year Computer Science and Engineering student focused on Python, Django, and software development.">
+  <meta name="theme-color" content="#030718">
+  <title>J Srisailam | Aurora Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-core"><span>JS</span></div>
+    <p>ENTERING THE GRID</p>
+  </div>
+
+  <div class="custom-cursor" id="cursor"></div>
+  <div class="cursor-aura" id="cursorAura"></div>
+  <div class="mouse-light" id="mouseLight"></div>
+
+  <div class="aurora-world" aria-hidden="true">
+    <div class="aurora aurora-one"></div>
+    <div class="aurora aurora-two"></div>
+    <div class="aurora aurora-three"></div>
+    <div class="horizon-glow"></div>
+    <div class="space-grid"></div>
+    <div class="planet planet-one"></div>
+    <div class="planet planet-two"></div>
+    <div class="orbit-ring ring-one"></div>
+    <div class="orbit-ring ring-two"></div>
+    <div class="geo-shape shape-cube"></div>
+    <div class="geo-shape shape-tetra"></div>
+    <div class="geo-shape shape-ring"></div>
+    <canvas id="particleCanvas"></canvas>
+    <div class="code-float code-1">&lt;/&gt;</div>
+    <div class="code-float code-2">{ }</div>
+    <div class="code-float code-3">λ</div>
+    <div class="code-float code-4">01</div>
+    <div class="code-float code-5">AI</div>
+    <div class="code-float code-6">[]</div>
+  </div>
+
+  <header class="navbar" id="navbar">
+    <a class="brand holo" href="#home" aria-label="J Srisailam home">
+      <span class="brand-orb">JS</span>
+      <span class="brand-copy"><b>Srisailam</b><small>Aurora Edition</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="menu-button" id="menuButton" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow reveal-up">SYSTEM ONLINE · HYDERABAD, INDIA</p>
+        <p class="greeting reveal-up">Hi, I'm</p>
+        <h1 class="hero-name reveal-up">J <span>SRISAILAM</span></h1>
+        <div class="role-terminal holo reveal-up"><span class="prompt">&gt;</span><span id="typedText"></span><span class="terminal-caret"></span></div>
+        <p class="hero-description reveal-up">Aspiring Software Developer crafting elegant digital experiences with Python, Django, and modern web technologies.</p>
+        <div class="hero-actions reveal-up">
+          <a class="neon-button primary magnetic" href="#projects">Explore Portfolio <span>↗</span></a>
+          <a class="neon-button secondary magnetic" href="assets/files/J-Srisailam-Resume.pdf" download>Download Resume</a>
+          <a class="neon-button ghost magnetic" href="#contact">Contact Me</a>
+        </div>
+        <div class="hero-meta reveal-up"><span><i></i> Open to opportunities</span><span>Python · Django · JavaScript</span></div>
+      </div>
+
+      <article class="profile-stage reveal-scale" aria-label="Interactive profile card">
+        <div class="profile-halo"></div>
+        <div class="profile-card tilt-card holo" id="profileCard">
+          <div class="photo-frame">
+            <img id="profileImage" src="assets/images/profile-placeholder.svg" alt="J Srisailam profile photo">
+            <label class="photo-upload" for="photoInput">＋ Upload Photo</label>
+            <input id="photoInput" type="file" accept="image/*" hidden>
+            <div class="photo-scan"></div>
+          </div>
+          <div class="profile-summary">
+            <div class="status-line"><span class="status-dot"></span><b>Available for projects</b></div>
+            <h2>J Srisailam</h2>
+            <p>Software Developer in the making</p>
+          </div>
+          <div class="profile-grid">
+            <div><strong>Final Year</strong><span>CSE Student</span></div>
+            <div><strong>Python</strong><span>Django Focus</span></div>
+            <div><strong>Hyderabad</strong><span>India</span></div>
+          </div>
+          <a class="profile-cta" href="#contact">Initialize connection <b>→</b></a>
+        </div>
+        <div class="floating-chip chip-python tilt-card holo"><span>Py</span><small>Python</small></div>
+        <div class="floating-chip chip-django tilt-card holo"><span>Dj</span><small>Django</small></div>
+        <div class="floating-chip chip-js tilt-card holo"><span>JS</span><small>JavaScript</small></div>
+      </article>
+
+      <a class="scroll-cue" href="#about" aria-label="Scroll to about section"><span>SCROLL</span><i></i></a>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section-heading reveal-up"><span class="section-number">01</span><p class="eyebrow">IDENTITY PROTOCOL</p><h2>About <em>Me</em></h2></div>
+      <div class="about-grid">
+        <div class="about-visual reveal-left">
+          <div class="portrait-machine tilt-card holo">
+            <div class="portrait-ring"></div><div class="portrait-ring reverse"></div>
+            <img id="aboutImage" src="assets/images/profile-placeholder.svg" alt="J Srisailam portrait">
+            <div class="portrait-caption"><span></span> Human · Developer · Learner</div>
+          </div>
+          <div class="data-panel holo panel-one tilt-card"><strong>∞</strong><span>Curiosity engine</span></div>
+          <div class="data-panel holo panel-two tilt-card"><strong>01</strong><span>Mission: build better</span></div>
+        </div>
+        <div class="about-content reveal-right">
+          <article class="about-panel holo tilt-card"><span class="quote-mark">“</span><p>I am a final-year B.Tech Computer Science and Engineering student with a keen interest in technology and innovation. I am eager to learn, improve my programming and software development skills, and gain practical experience by building meaningful applications.</p></article>
+          <article class="about-panel goal holo tilt-card"><span class="goal-icon">◎</span><p>My goal is to apply my technical knowledge, solve real-world problems, and grow as a professional software developer.</p></article>
+          <div class="tag-row"><span>Problem Solver</span><span>Python Enthusiast</span><span>Future Builder</span><span>Creative Thinker</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section education" id="education">
+      <div class="section-heading reveal-up"><span class="section-number">02</span><p class="eyebrow">ACADEMIC DATABASE</p><h2>Education</h2></div>
+      <div class="timeline">
+        <div class="timeline-track"><span></span></div>
+        <article class="education-card holo tilt-card reveal-up">
+          <div class="timeline-icon">🎓</div>
+          <div class="education-meta"><span>2023 — PRESENT</span><span class="live-badge">CURRENTLY PURSUING</span></div>
+          <h3>Bachelor of Technology</h3><p class="degree">Computer Science and Engineering</p><p class="institution">Brilliant Grammar School Educational Society's Group of Institutions</p>
+          <div class="education-footer"><span>B.Tech · CSE</span><a href="#contact">Open profile →</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section skills" id="skills">
+      <div class="section-heading reveal-up"><span class="section-number">03</span><p class="eyebrow">CAPABILITY MATRIX</p><h2>Technical <em>Skills</em></h2></div>
+      <div class="skills-grid">
+        <article class="skill-card holo tilt-card reveal-up"><div class="card-head"><span>01</span><h3>Programming</h3><i>&lt;/&gt;</i></div><div class="skill-item"><b>C</b><span>Core fundamentals</span><div class="skill-track"><i style="--skill:88%"></i></div></div><div class="skill-item"><b>Python</b><span>Scripting & backend</span><div class="skill-track"><i style="--skill:90%"></i></div></div></article>
+        <article class="skill-card holo tilt-card reveal-up"><div class="card-head"><span>02</span><h3>Frontend</h3><i>▣</i></div><div class="skill-item"><b>HTML5</b><span>Semantic structure</span><div class="skill-track"><i style="--skill:92%"></i></div></div><div class="skill-item"><b>CSS3</b><span>Responsive interfaces</span><div class="skill-track"><i style="--skill:90%"></i></div></div><div class="skill-item"><b>JavaScript</b><span>Interactive experiences</span><div class="skill-track"><i style="--skill:84%"></i></div></div></article>
+        <article class="skill-card holo tilt-card reveal-up"><div class="card-head"><span>03</span><h3>Backend</h3><i>⌁</i></div><div class="skill-item"><b>Django</b><span>Web application development</span><div class="skill-track"><i style="--skill:82%"></i></div></div></article>
+        <article class="skill-card holo tilt-card reveal-up"><div class="card-head"><span>04</span><h3>Tools</h3><i>⚙</i></div><div class="skill-item"><b>VS Code</b><span>Development environment</span><div class="skill-track"><i style="--skill:94%"></i></div></div><div class="skill-item"><b>Git / GitHub</b><span>Version control</span><div class="skill-track"><i style="--skill:88%"></i></div></div><div class="skill-item"><b>Vercel</b><span>Deployment workflow</span><div class="skill-track"><i style="--skill:82%"></i></div></div></article>
+      </div>
+      <div class="soft-system reveal-up"><div class="soft-heading"><span>SOFT SKILLS</span><h3>Human capabilities</h3></div><div class="soft-grid"><div class="soft-card holo"><span>🤝</span><b>Teamwork</b><small>Collaborate with purpose</small></div><div class="soft-card holo"><span>🧠</span><b>Problem Solving</b><small>Break complexity down</small></div><div class="soft-card holo"><span>⏱</span><b>Time Management</b><small>Prioritize what matters</small></div><div class="soft-card holo"><span>🔥</span><b>Self-Motivated</b><small>Keep learning forward</small></div><div class="soft-card holo"><span>💬</span><b>Communication</b><small>Share ideas clearly</small></div></div></div>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="section-heading reveal-up"><span class="section-number">04</span><p class="eyebrow">FEATURED MISSION</p><h2>Project <em>Spotlight</em></h2></div>
+      <article class="project-card holo tilt-card reveal-scale">
+        <div class="project-visual"><div class="pulse pulse-one"></div><div class="pulse pulse-two"></div><div class="heartbeat"><svg viewBox="0 0 220 90" aria-hidden="true"><path d="M0 45h30l10-18 17 36 12-25 10 7h141" /></svg></div><div class="ml-core"><span>ML</span><i></i><i></i><i></i></div><div class="visual-label"><b>AI / HEALTHCARE</b><span>Predictive intelligence</span></div></div>
+        <div class="project-content"><div class="project-top"><span class="project-badge">Featured Project</span><span>Machine Learning</span></div><h3>PREDICTING THE CLASSIFICATION OF HEART FAILURE PATIENTS USING OPTIMIZED MACHINE LEARNING ALGORITHMS</h3><p>This project predicts whether a patient is at risk of heart failure using optimized machine learning algorithms trained on clinical data.</p><p>By comparing and tuning different models, the project aims to improve prediction accuracy and support early diagnosis, helping healthcare professionals make better treatment decisions.</p><div class="project-block"><h4>Problem statement</h4><p>Develop a reliable approach for identifying patients at risk of heart failure from clinical data to support earlier diagnosis and better treatment decisions.</p></div><div class="project-block"><h4>Solution approach</h4><p>Compare and tune multiple machine learning models on clinical data to improve prediction accuracy. Project links, models, datasets, and metrics will be added when confirmed.</p></div><div class="tech-row"><span>Python</span><span>Machine Learning</span><span>Clinical Data</span><span>Model Tuning</span></div><div class="project-actions"><button class="neon-button primary project-details" type="button">View Project Details</button><a class="neon-button secondary" href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub Repository</a><span class="live-note">Live demo link can be added when available</span></div></div>
+      </article>
+      <div class="project-modal" id="projectModal" aria-hidden="true"><div class="modal-backdrop" data-close></div><div class="modal-card holo" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" type="button" data-close aria-label="Close project details">×</button><span class="eyebrow">PROJECT DETAILS</span><h3 id="modalTitle">Heart Failure Prediction</h3><p>The project compares and optimizes machine learning algorithms to predict heart failure risk and support early diagnosis.</p><div class="modal-grid"><div><h4>Problem</h4><p>Support healthcare professionals with early, data-driven risk identification.</p></div><div><h4>Approach</h4><p>Train, compare, and tune models using clinical data to improve prediction accuracy.</p></div></div><p class="placeholder-note">Repository, live demo, datasets, model details, and performance metrics are intentionally left blank until confirmed.</p></div></div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="contact-layout"><div class="contact-copy reveal-left"><span class="section-number">05</span><p class="eyebrow">OPEN CHANNEL</p><h2>Let's <em>Connect</em></h2><p>I'm always interested in learning, collaborating, and exploring opportunities to grow as a software developer.</p><div class="contact-direct"><a class="contact-line" href="mailto:Jsrisailamjsrisailam57@gmail.com"><span>Email</span><b>Jsrisailamjsrisailam57@gmail.com</b></a><a class="contact-line" href="tel:+917995464427"><span>Phone</span><b>+91 79954 64427</b></a><a class="contact-line" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><b>Connect professionally</b></a><div class="contact-line"><span>Location</span><b>Hyderabad, Telangana, India</b></div></div><button class="neon-button primary copy-email" type="button" data-email="Jsrisailamjsrisailam57@gmail.com">Copy Email Address</button></div><form class="contact-form holo tilt-card reveal-right" id="contactForm"><div class="form-heading"><span>MESSAGE</span><h3>Say hello</h3></div><label>Name<input type="text" name="name" autocomplete="name" placeholder="Your name" required></label><label>Email<input type="email" name="email" autocomplete="email" placeholder="Your email" required></label><label>Message<textarea name="message" rows="5" placeholder="Tell me about your idea or opportunity" required></textarea></label><button class="neon-button primary" type="submit">Open Email Draft <span>↗</span></button><p class="form-note">This opens your email client with the message prepared. It does not send automatically.</p></form></div>
+    </section>
+  </main>
+
+  <footer><div class="footer-inner"><div><strong>Designed & Developed by J Srisailam</strong><span>Aspiring Software Developer</span></div><p>© 2026 J Srisailam. All Rights Reserved.</p><div class="social-links"><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a><a href="mailto:Jsrisailamjsrisailam57@gmail.com" aria-label="Email">@</a><a href="#home" aria-label="Back to top">↑</a></div></div></footer>
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
